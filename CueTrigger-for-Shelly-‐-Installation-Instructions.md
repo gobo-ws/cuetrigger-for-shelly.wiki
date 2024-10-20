@@ -53,13 +53,13 @@
    - Click on the "Scripts" menu option
    - Click the "Create script" button
      
-     <img src="gfx/add_script.png" alt="Add script" width="600" />
+     <img src="[gfx/](https://raw.githubusercontent.com/gobo-ws/cuetrigger-for-shelly/refs/heads/main/gfx/)add_script.png" alt="Add script" width="600" />
      
    - In the "Script name" field, name the script (for example, CueTrigger for Shelly)
    - Paste the code into the white field and click "Save"
    - Press "Start". In the "Console" box you should now see the text: "CueTrigger for Shelly is running in switch mode. Device hostname/IP:"
   
-      <img src="gfx/script_running.png" alt="Script is running" width="600" />
+      <img src="[gfx/](https://raw.githubusercontent.com/gobo-ws/cuetrigger-for-shelly/refs/heads/main/gfx/)script_running.png" alt="Script is running" width="600" />
 
 8. **Example command to update configuration using KVS:**
    - To connect to the Shelly device at `192.168.33.1` and update the Cue with ID 2 to `32`, open your web browser and enter the following URL:
