@@ -13,7 +13,7 @@
 ---
 
 1. **Download and edit configuration:**
-   - Download the [cuetrigger-for-shelly.js](https://raw.githubusercontent.com/gobo-ws/cuetrigger-for-shelly/refs/heads/main/script/cuetrigger-for-shelly.js) file
+   - Download the [cuetrigger-for-shelly-vp.js](https://raw.githubusercontent.com/gobo-ws/cuetrigger-for-shelly/refs/heads/main/scripts/visual%20productions/cuetrigger-for-shelly-vp.js) file
    - Open the file with a text editor to edit the configuration section
 
 2. **Configuration section:**
