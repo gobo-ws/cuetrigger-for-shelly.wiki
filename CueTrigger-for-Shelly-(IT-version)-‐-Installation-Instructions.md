@@ -49,7 +49,7 @@
 8. **Example command to update configuration using KVS:**
    - To connect to the Shelly device at `192.168.33.1` and update the Cue with ID 2 to `32`, open your web browser and enter the following URL:
      ```
-     http://192.168.33.1/rpc/KVS.Set?key="cueId2"&value="32"
+     http://192.168.33.1/rpc/KVS.Set?key="cs_cueId2"&value="32"
      ```
 9. **Restart the script after updating a KVS variable:**
    - Stop script 1:
